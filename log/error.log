@@ -1,0 +1,395 @@
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:27.749Z'
+}
+{
+  message: "Xato yuz berdi: Email 'ali.valiyev@example.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:37.917Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:08.921Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:18.616Z'
+}
+{
+  message: 'Xato yuz berdi: Error sending OTP',
+  error: undefined,
+  stack: undefined,
+  statusCode: 500,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:41:51.191Z'
+}
+{
+  message: 'Xato yuz berdi: Invalid or expired OTP',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:45:44.227Z'
+}
+{
+  message: 'Xato yuz berdi: Error sending OTP',
+  error: undefined,
+  stack: undefined,
+  statusCode: 500,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:26.678Z'
+}
+{
+  message: 'Xato yuz berdi: Error sending OTP',
+  error: undefined,
+  stack: undefined,
+  statusCode: 500,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:49:04.574Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:52:21.583Z'
+}
+{
+  message: 'Xato yuz berdi: Admin not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:52:30.347Z'
+}
+{
+  message: 'Xato yuz berdi: No refresh token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:55:26.989Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '1' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:10.840Z'
+}
+{
+  message: 'Xato yuz berdi: "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:23.625Z'
+}
+{
+  message: 'Xato yuz berdi: "name" is required, "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:27.265Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:00.333Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:05.718Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '1' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:11.871Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:20.766Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: 'undefined' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:32.437Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: 'undefined' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:58.957Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:42.590Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:46.861Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '2' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:50.888Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:14.594Z'
+}
+{
+  message: "Xato yuz berdi: phone_number: '+998901234567' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:27.771Z'
+}
+{
+  message: 'Xato yuz berdi: "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:43.728Z'
+}
+{
+  message: "Xato yuz berdi: Email 'valiyev@example.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:35.508Z'
+}
+{
+  message: 'Xato yuz berdi: No refresh token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:59.089Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:05.438Z'
+}
+{
+  message: 'Xato yuz berdi: Password incorrect',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:25.751Z'
+}
+{
+  message: 'Xato yuz berdi: Password incorrect',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:36.225Z'
+}
+{
+  message: 'Xato yuz berdi: No refresh token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:56.342Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:08:18.736Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:01.833Z'
+}
+{
+  message: 'Xato yuz berdi: Invalid token',
+  error: undefined,
+  stack: undefined,
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:08.752Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:28.216Z'
+}
+{
+  message: 'Xato yuz berdi: Invalid token',
+  error: undefined,
+  stack: undefined,
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:37.277Z'
+}
+{
+  message: 'Xato yuz berdi: "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:10:57.759Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:11:06.143Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '2' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:12:50.248Z'
+}
+{
+  message: "Xato yuz berdi: Email 'ali.valiyev@example.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:14:12.122Z'
+}
+{
+  message: "Xato yuz berdi: Service with id: '1' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:15:43.100Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:09.944Z'
+}
+{
+  message: 'Xato yuz berdi: User not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:16.435Z'
+}
+{
+  message: "Xato yuz berdi: Email 'ali2@2xa2ple.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:21.122Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:56.994Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:03.293Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:39.846Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:58.449Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:22:37.058Z'
+}
+{
+  message: 'Xato yuz berdi: Password incorrect',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:23:14.423Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:24:29.132Z'
+}
+{
+  message: 'Xato yuz berdi: Admin not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:51:42.923Z'
+}
+{
+  message: 'Xato yuz berdi: Could not create a creator',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:52:17.909Z'
+}
+{
+  message: "Xato yuz berdi: Email 'javokhir.dev1@gmail.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:52:35.094Z'
+}

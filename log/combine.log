@@ -1,0 +1,1624 @@
+{
+  message: 'Muvaffaqiyatli response: Branches retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:24.814Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:27.749Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branches retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:34.458Z'
+}
+{
+  message: "Xato yuz berdi: Email 'ali.valiyev@example.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:37.917Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Users retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:46.647Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:57:58.790Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:03.824Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:06.712Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Courier successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:10.155Z'
+}
+{
+  message: 'Muvaffaqiyatli response: User successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:12.983Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Service successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:16.167Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Order successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:21.239Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Order item successfully added and order total updated',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:31.926Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Payment successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:39.052Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Orders retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T20:58:43.410Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Payments retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:00:04.651Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Payment successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:00:24.051Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Orders retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:00:27.959Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Payment successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:00:34.725Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Orders retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:00:37.727Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:01:17.586Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:01:24.890Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:01:32.300Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:04:00.728Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T21:04:03.351Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:11:57.906Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:12:11.218Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:12:12.647Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:12:19.488Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:03.563Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:08.921Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:18.616Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:32.498Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:46.215Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admins retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:13:56.283Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:14:10.075Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:14:30.799Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:14:44.318Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:15:54.688Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:15:59.325Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:16:25.704Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:16:37.675Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:29:04.804Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:30:34.018Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:30:51.888Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:31:02.190Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:31:19.303Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:31:31.019Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:31:47.552Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:32:02.528Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:35:33.485Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:36:27.229Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:38:52.564Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:38:56.129Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:38:58.364Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:38:59.558Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:00.937Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:02.285Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:03.716Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:10.113Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:12.198Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:17.722Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:33.147Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:36.002Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:39:47.306Z'
+}
+{
+  message: 'Xato yuz berdi: Error sending OTP',
+  error: undefined,
+  stack: undefined,
+  statusCode: 500,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:41:51.191Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:44:17.693Z'
+}
+{
+  message: 'Muvaffaqiyatli response: OTP sent to email',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:44:23.297Z'
+}
+{
+  message: 'Muvaffaqiyatli response: OTP verified successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:45:39.861Z'
+}
+{
+  message: 'Xato yuz berdi: Invalid or expired OTP',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:45:44.227Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:47:51.151Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:07.548Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:08.592Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:10.043Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:12.498Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:14.826Z'
+}
+{
+  message: 'Xato yuz berdi: Error sending OTP',
+  error: undefined,
+  stack: undefined,
+  statusCode: 500,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:48:26.678Z'
+}
+{
+  message: 'Xato yuz berdi: Error sending OTP',
+  error: undefined,
+  stack: undefined,
+  statusCode: 500,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:49:04.574Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:49:54.877Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:49:57.411Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:49:59.373Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:50:02.461Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:50:04.935Z'
+}
+{
+  message: 'Muvaffaqiyatli response: OTP sent to email',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:50:06.896Z'
+}
+{
+  message: 'Muvaffaqiyatli response: OTP verified successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:51:05.945Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:52:21.583Z'
+}
+{
+  message: 'Xato yuz berdi: Admin not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:52:30.347Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:52:37.531Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:53:01.621Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branches retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:53:16.237Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:53:22.396Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:53:37.882Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch updated successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:54:15.858Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch deleted successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:54:32.037Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admins retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:54:59.274Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Token refreshed',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:55:18.014Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Logout successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:55:22.529Z'
+}
+{
+  message: 'Xato yuz berdi: No refresh token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:55:26.989Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '1' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:10.840Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:17.123Z'
+}
+{
+  message: 'Xato yuz berdi: "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:23.625Z'
+}
+{
+  message: 'Xato yuz berdi: "name" is required, "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:56:27.265Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:00.333Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:05.718Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '1' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:11.871Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Courier successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:16.002Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:20.766Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: 'undefined' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:32.437Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: 'undefined' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:57:58.957Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Courier updated successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:58:11.831Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:01.140Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:14.417Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:27.098Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:42.590Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 404,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:46.861Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '2' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-16T23:59:50.888Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:01.743Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:05.791Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:14.594Z'
+}
+{
+  message: "Xato yuz berdi: phone_number: '+998901234567' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:27.771Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:34.098Z'
+}
+{
+  message: 'Xato yuz berdi: "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:00:43.728Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:01:13.900Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admins retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:01:57.920Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:01.345Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:05.241Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin updated successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:21.016Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin deleted successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:28.521Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:35.066Z'
+}
+{
+  message: "Xato yuz berdi: Email 'valiyev@example.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:35.508Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:48.086Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Token refreshed',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:51.929Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Logout successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:54.884Z'
+}
+{
+  message: 'Xato yuz berdi: No refresh token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:02:59.089Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Courier successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:05:41.146Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Courier updated successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:05:52.909Z'
+}
+{
+  message: 'Xato yuz berdi: Courier not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:05.438Z'
+}
+{
+  message: 'Xato yuz berdi: Password incorrect',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:25.751Z'
+}
+{
+  message: 'Xato yuz berdi: Password incorrect',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:36.225Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:47.389Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Logout successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:52.353Z'
+}
+{
+  message: 'Xato yuz berdi: No refresh token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:56.342Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:06:59.296Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Token refreshed',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:07:01.897Z'
+}
+{
+  message: 'Muvaffaqiyatli response: User successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:07:31.718Z'
+}
+{
+  message: 'Muvaffaqiyatli response: User updated successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:07:41.414Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:08:11.411Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:08:18.736Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:08:33.446Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Service successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:08:49.391Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:01.833Z'
+}
+{
+  message: 'Xato yuz berdi: Invalid token',
+  error: undefined,
+  stack: undefined,
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:08.752Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Services retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:14.956Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:28.216Z'
+}
+{
+  message: 'Xato yuz berdi: Invalid token',
+  error: undefined,
+  stack: undefined,
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:37.277Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Service retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:09:47.661Z'
+}
+{
+  message: 'Xato yuz berdi: "status" must be one of [active, inactive, pending, closed, suspended]',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:10:57.759Z'
+}
+{
+  message: "Xato yuz berdi: name: 'Chilonzor Branch' is already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:11:06.143Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:11:11.461Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:15:28.802Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:23:29.106Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:23:32.843Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:33:21.269Z'
+}
+{
+  message: 'Muvaffaqiyatli response: OTP sent to email',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:33:26.406Z'
+}
+{
+  message: 'Muvaffaqiyatli response: OTP verified successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:35:12.035Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:38:15.345Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:41:45.976Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T00:54:20.816Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:10:19.628Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Branch successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:10:39.327Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:11:08.979Z'
+}
+{
+  message: "Xato yuz berdi: Branch with id: '2' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:12:50.248Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Courier successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:12:55.137Z'
+}
+{
+  message: "Xato yuz berdi: Email 'ali.valiyev@example.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:14:12.122Z'
+}
+{
+  message: 'Muvaffaqiyatli response: User successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:15:26.803Z'
+}
+{
+  message: "Xato yuz berdi: Service with id: '1' not found",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:15:43.100Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Service successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:15:51.088Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Order successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:15:57.843Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:16:22.969Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:16:33.331Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:16:35.172Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:16:40.712Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:16:59.558Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:17:03.780Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:17:15.887Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:05.956Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:08.848Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:09.944Z'
+}
+{
+  message: 'Xato yuz berdi: User not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:16.435Z'
+}
+{
+  message: "Xato yuz berdi: Email 'ali2@2xa2ple.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:21.122Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:37.800Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:18:56.994Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:03.293Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:39.846Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:48.418Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:19:58.449Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:22:05.196Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:22:08.810Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:22:16.623Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:22:24.253Z'
+}
+{
+  message: "Xato yuz berdi: Forbidden: You don't have permission",
+  statusCode: 403,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:22:37.058Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:23:03.269Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:23:07.804Z'
+}
+{
+  message: 'Xato yuz berdi: Password incorrect',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:23:14.423Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:23:23.554Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Order successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:23:48.634Z'
+}
+{
+  message: 'Xato yuz berdi: Access denied. No token provided',
+  statusCode: 401,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:24:29.132Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:24:45.257Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Order item successfully added and order total updated',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:25:08.432Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Orders retrieved successfully',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:25:21.669Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:27:36.566Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:27:39.310Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:29:45.298Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:45:58.460Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:47:31.505Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:47:35.742Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:19.763Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:21.427Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:24.015Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:27.446Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:38.503Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:43.123Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:49:47.135Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:50:22.973Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:50:34.989Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:50:39.969Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:50:51.130Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:50:54.727Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:51:17.199Z'
+}
+{
+  message: 'Xato yuz berdi: Admin not found',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:51:42.923Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:51:44.391Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Login successful',
+  statusCode: 200,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:51:54.160Z'
+}
+{
+  message: 'Xato yuz berdi: Could not create a creator',
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:52:17.909Z'
+}
+{
+  message: "Xato yuz berdi: Email 'javokhir.dev1@gmail.com' already exists",
+  statusCode: 400,
+  level: 'error',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:52:35.094Z'
+}
+{
+  message: 'Muvaffaqiyatli response: Admin successfully added',
+  statusCode: 201,
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:52:43.253Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:54:28.885Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:55:57.405Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T01:56:43.286Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:12:54.833Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:19:44.925Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:19:47.208Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:19:53.304Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:19:55.951Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:20:01.549Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:20:11.118Z'
+}
+{
+  message: 'Server started at port: 3001',
+  level: 'info',
+  label: 'Courier Service',
+  timestamp: '2025-09-17T15:20:53.704Z'
+}
